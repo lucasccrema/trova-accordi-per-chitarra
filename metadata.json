@@ -1,0 +1,6 @@
+{
+  "name": "FretSense",
+  "description": "Load an MP3 audio track to analyze its harmonic structure and transcribe synchronized guitar chords, voicings, and capo charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
